@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Glossário Técnico: HTML e CSS</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Glossário Técnico de HTML e CSS</h1>
+    <p>
+      Este site foi desenvolvido como material de apoio para estudantes de desenvolvimento web.
+      Aqui você encontrará explicações e exemplos de tags HTML e propriedades CSS, além de um espaço reservado para JavaScript.
+    </p>
+  </header>
+
+  <div class="tabs">
+    <input type="radio" id="tab-html" name="tabs" checked>
+    <label for="tab-html" class="tab-label">Tags HTML</label>
+
+    <input type="radio" id="tab-css" name="tabs">
+    <label for="tab-css" class="tab-label">Propriedades CSS</label>
+
+    <input type="radio" id="tab-js" name="tabs">
+    <label for="tab-js" class="tab-label">JavaScript</label>
+
+    <div class="content">
+
+      <section id="content-html" class="tab-content">
+        <h2> Tags HTML</h2>
+
+        <div class="item">
+          <strong>&lt;img&gt;</strong> – Define uma imagem.
+          <code><img src="imagem.jpg" alt="Descrição da imagem"></code>
+        </div>
+
+        <div class="item">
+          <strong>&lt;a&gt;</strong> – Cria um link clicável.
+          <code><a href="https://exemplo.com" target="_blank" rel="noopener noreferrer">Visite nosso site</a></code>
+        </div>
+
+        <div class="item">
+          <strong>&lt;div&gt;</strong> – Container genérico.
+          <code><div>Conteúdo aqui</div></code>
+        </div>
+
+        <div class="item">
+          <strong>&lt;p&gt;</strong> – Parágrafo de texto.
+          <code><p>Este é um parágrafo.</p></code>
+        </div>
+
+        <div class="item">
+          <strong>&lt;h1&gt; a &lt;h6&gt;</strong> – Títulos de diferentes níveis.
+          <code><h1>Título Principal</h1></code>
+        </div>
+
+        <div class="item">
+          <strong>&lt;ul&gt;</strong> – Lista não ordenada.
+          <code>
+            <ul>
+              <li>Item 1</li>
+              <li>Item 2</li>
+            </ul>
+          </code>
+        </div>
+
+        <div class="item">
+          <strong>&lt;ol&gt;</strong> – Lista ordenada.
+          <code>
+            <ol>
+              <li>Primeiro</li>
+              <li>Segundo</li>
+            </ol>
+          </code>
+        </div>
+
+        <div class="item">
+          <strong>&lt;li&gt;</strong> – Item de lista.
+          <code><li>Elemento de lista</li></code>
+        </div>
+
+        <div class="item">
+          <strong>&lt;header&gt;</strong> – Cabeçalho da página ou seção.
+          <code><header>Conteúdo do cabeçalho</header></code>
+        </div>
+
+        <div class="item">
+          <strong>&lt;footer&gt;</strong> – Rodapé da página ou seção.
+          <code><footer>Conteúdo do rodapé</footer></code>
+        </div>
+      </section>
+
+      <section id="content-css" class="tab-content">
+        <h2> Propriedades CSS</h2>
+
+        <div class="item">
+          <strong>color</strong> – Define a cor do texto.
+          <code>color: blue;</code>
+        </div>
+
+        <div class="item">
+          <strong>margin</strong> – Espaçamento externo.
+          <code>margin: 20px;</code>
+        </div>
+
+        <div class="item">
+          <strong>padding</strong> – Espaçamento interno.
+          <code>padding: 10px;</code>
+        </div>
+
+        <div class="item">
+          <strong>background-color</strong> – Cor de fundo.
+          <code>background-color: #f0f0f0;</code>
+        </div>
+
+        <div class="item">
+          <strong>border</strong> – Borda ao redor do elemento.
+          <code>border: 1px solid black;</code>
+        </div>
+
+        <div class="item">
+          <strong>font-size</strong> – Tamanho da fonte.
+          <code>font-size: 16px;</code>
+        </div>
+
+        <div class="item">
+          <strong>text-align</strong> – Alinhamento do texto.
+          <code>text-align: center;</code>
+        </div>
+
+        <div class="item">
+          <strong>display</strong> – Tipo de exibição do elemento.
+          <code>display: flex;</code>
+        </div>
+
+        <div class="item">
+          <strong>width</strong> – Largura do elemento.
+          <code>width: 100%;</code>
+        </div>
+
+        <div class="item">
+          <strong>height</strong> – Altura do elemento.
+          <code>height: 200px;</code>
+        </div>
+      </section>
+
+      <section id="content-js" class="tab-content">
+        <h2> JavaScript</h2>
+        <p>Aguardando implementação...</p>
+        <img src="assets/loading.gif" alt="Carregando..." width="60" />
+      </section>
+
+    </div>
+  </div>
+
+  <footer>
+    Site desenvolvido por Nahuel Cortez, com fins educativos. Todos os direitos reservados. © 2025
+  </footer>
+
+</body>
+</html>
