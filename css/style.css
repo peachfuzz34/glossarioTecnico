@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+    color: #333;
+    padding: 20px;
+  }
+  
+  header {
+    background: linear-gradient(to right, #007BFF, #0056b3);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 30px;
+  }
+  
+  header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+  
+  header p {
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+    font-size: 1rem;
+  }
+  
+  .tabs {
+    max-width: 960px;
+    margin: 0 auto 40px auto;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    padding: 20px;
+  }
+  
+  input[type="radio"] {
+    display: none;
+  }
+  
+  label.tab-label {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-right: 5px;
+    cursor: pointer;
+    background: #ddd;
+    border-radius: 8px 8px 0 0;
+    font-weight: bold;
+    color: #555;
+    transition: background-color 0.3s, color 0.3s;
+    user-select: none;
+  }
+  
+  input[type="radio"]:checked + label.tab-label {
+    background: #007BFF;
+    color: white;
+    position: relative;
+    top: 2px;
+    box-shadow: 0 -2px 8px rgba(0,123,255,0.6);
+  }
+  
+  .tab-content {
+    border: 1px solid #ddd;
+    border-top: none;
+    padding: 20px;
+    border-radius: 0 8px 8px 8px;
+    background: #fff;
+    display: none;
+  }
+  
+  #tab-html:checked ~ .content #content-html,
+  #tab-css:checked ~ .content #content-css,
+  #tab-js:checked ~ .content #content-js {
+    display: block;
+  }
+  
+  .item {
+    background: #f0f8ff;
+    border-left: 6px solid #007BFF;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  }
+  
+  .item strong {
+    color: #0056b3;
+    font-size: 1.1rem;
+  }
+  
+  .item code {
+    display: block;
+    background: #eee;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 5px;
+    font-family: monospace;
+    overflow-x: auto;
+  }
+  
+  footer {
+    max-width: 960px;
+    margin: 40px auto 20px auto;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #666;
+  }
+  
+  @media(max-width: 600px){
+    label.tab-label {
+      padding: 10px 15px;
+      font-size: 0.9rem;
+    }
+  
+    header h1 {
+      font-size: 1.5rem;
+    }
+  }
